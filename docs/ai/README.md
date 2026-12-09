@@ -1,6 +1,6 @@
 # Start here — Aer Hardware handoff
 
-Updated 2026-12-08. Read this and [AGENTS.md](../../AGENTS.md), then verify the checkout before continuing.
+Updated 2026-12-09. Read this and [AGENTS.md](../../AGENTS.md), then verify the checkout before continuing.
 
 ## Current direction — December 8
 
@@ -8,11 +8,11 @@ Aer is the name for the open-source project. Its first release focuses on live c
 
 Start the next lesson by tracing the Zephyr build and bringing up one Sense board. Follow with bounded mic capture over USB, host captions, saved transcripts and source-linked questions. See the [development plan](development_plan.md) for the first-release milestones. The user still owns implementation and build/flash execution unless they explicitly delegate a step.
 
-## Repository staging
+## Repository status
 
-This is the active firmware checkout, [aer-hardware](https://github.com/aad45/aer-hardware). Its snapshot starts from `ead-glass/hardware` at `c42e94b` plus the December 8 roadmap edits. [aer-handheld](https://github.com/aad45/aer-handheld) and [aer-backend](https://github.com/aad45/aer-backend) start with scope READMEs. The three Aer repositories are private during release preparation.
+This is the public firmware repository, [aer-hardware](https://github.com/aad45/aer-hardware). `develop` is the default branch for active work. Its snapshot starts from the original hardware repository at `c42e94b` plus the December 8 roadmap edits. The companion app and backend repositories are private and contain scope READMEs.
 
-Before public release, select a project license, verify third-party notices and remove private material from the staged repositories and all new commits. Verify a fresh checkout can run the host build and bring up one XIAO ESP32-S3 Sense in Zephyr. Proceed with the blink lesson, followed by onboard mic capture over USB.
+A project-wide license is still pending. Verify third-party notices and keep private material out of public commits. Verify a fresh checkout can run the host build and bring up one XIAO ESP32-S3 Sense in Zephyr. Proceed with the blink lesson, followed by onboard mic capture over USB.
 
 ## Read order
 

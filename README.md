@@ -1,21 +1,22 @@
 # Aer Hardware
 
-Zephyr firmware and a laptop HUD preview for Aer, a wearable for live captions and transcript recall. The prototype uses a XIAO ESP32-S3 Sense and an ESP32-S3 DevKit.
+Aer is my open-source wearable project for live captions and transcript recall. I’m building it to make conversations easier to follow and revisit, with people who are hard of hearing or have memory difficulties in mind.
 
-Companion repositories: [aer-handheld](https://github.com/aad45/aer-handheld) and [aer-backend](https://github.com/aad45/aer-backend).
+**Work in progress.** This public repo contains the Zephyr firmware scaffold, a laptop HUD preview, and host tests. The current hardware target is the XIAO ESP32-S3 Sense. The next milestone is capturing audio from its onboard microphone and displaying captions in the laptop preview. See the [development plan](docs/ai/development_plan.md) for the rest of the roadmap.
+
+Active development happens on `develop`. A project-wide license is still pending. Third-party files retain their existing notices.
 
 **Starting on another computer or with another AI:** read [AGENTS.md](AGENTS.md), then [the current handoff](docs/ai/README.md). The [codebase structure](docs/ai/codebase_structure.md) explains the target layout and small migration steps. These documents belong to this repository and travel with committed/pushed changes.
-
-The current source includes a Zephyr scaffold, portable framebuffer and text rendering, host tests and an SDL paging preview. Start with the [development plan](docs/ai/development_plan.md) for the captions and transcript recall milestones.
 
 Use the [personal memory ledger](docs/personal/memory_calculations.md) for per-chip resource accounting, and [project context](docs/personal/project_context.md) for earlier decisions and important references. The old 2 MB RAM ceiling was superseded; exact hardware and budgets remain unresolved. The laptop preview displays a shared 640 × 350 one-bit framebuffer with paged sample text. Code and device operations remain user-controlled; see the latest handoff for the active lesson.
 
 ## Laptop tests and preview
 
-Run these commands from the `aer-hardware` repository root. On the current Mac:
+Clone the public repository and run the commands below from its root.
 
 ```sh
-cd /Users/aad/Documents/Code/glass/open-source/aer-hardware
+git clone https://github.com/aad45/aer-hardware.git
+cd aer-hardware
 ```
 
 Requires CMake 3.28+, GCC or Clang with AddressSanitizer/UndefinedBehaviorSanitizer support, and SDL3 3.4+. Unity is already included in the repository. Host commands do not require a board or Zephyr environment.
