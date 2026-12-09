@@ -1,19 +1,21 @@
-# Glass Hardware
+# Aer Wearable
 
-Zephyr firmware workspace for the XIAO ESP32-S3 Sense sensor and ESP32-S3 DevKit HUD prototype.
+Zephyr firmware and a laptop HUD preview for Aer, a wearable for live captions and transcript recall. The prototype uses a XIAO ESP32-S3 Sense and an ESP32-S3 DevKit.
+
+Companion repositories: [aer-handheld](https://github.com/ead-glass/aer-handheld) and [aer-backend](https://github.com/ead-glass/aer-backend).
 
 **Starting on another computer or with another AI:** read [AGENTS.md](AGENTS.md), then [the current handoff](docs/ai/README.md). The [codebase structure](docs/ai/codebase_structure.md) explains the target layout and small migration steps. These documents belong to this repository and travel with committed/pushed changes.
 
-The current source includes a Zephyr scaffold, portable framebuffer/text methods, host tests and an SDL paging preview. Start with the [HUD-first development plan](docs/ai/development_plan.md) for implementation order and acceptance checks. There is no fixed deadline; the plan does not imply all features are implemented yet.
+The current source includes a Zephyr scaffold, portable framebuffer and text rendering, host tests and an SDL paging preview. Start with the [development plan](docs/ai/development_plan.md) for the captions and transcript recall milestones.
 
 Use the [personal memory ledger](docs/personal/memory_calculations.md) for per-chip resource accounting, and [project context](docs/personal/project_context.md) for earlier decisions and important references. The old 2 MB RAM ceiling was superseded; exact hardware and budgets remain unresolved. The laptop preview displays a shared 640 × 350 one-bit framebuffer with paged sample text. Code and device operations remain user-controlled; see the latest handoff for the active lesson.
 
 ## Laptop tests and preview
 
-Run these commands from the `hardware` repository root. On the current Mac:
+Run these commands from the `aer-wearable` repository root. On the current Mac:
 
 ```sh
-cd /Users/aad/Documents/Code/glass/hardware
+cd /Users/aad/Documents/Code/glass/open-source/aer-wearable
 ```
 
 Requires CMake 3.28+, GCC or Clang with AddressSanitizer/UndefinedBehaviorSanitizer support, and SDL3 3.4+. Unity is already included in the repository. Host commands do not require a board or Zephyr environment.

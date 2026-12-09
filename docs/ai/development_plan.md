@@ -4,7 +4,7 @@ Updated December 8, 2026. The user wants open-source firmware and wants to learn
 
 ## First release direction
 
-Recommendation: continue in the existing `hardware` repository and publish it after reviewing tracked files, history, third-party notices and contribution rights. Choose a project license and make the build reproducible from a fresh checkout. If the old history needs to stay private, publish a reviewed snapshot in a new repository. Repository visibility and license selection are still open decisions.
+Continue in `aer-wearable`, the snapshot of the original firmware. Before making it public, review tracked files, snapshot history, third-party notices and contribution rights. Choose a project license and verify the build from a fresh checkout.
 
 | Order | Milestone | Evidence |
 | ---: | --- | --- |

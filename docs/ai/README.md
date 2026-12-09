@@ -1,16 +1,16 @@
-# Start here — Glass AI handoff
+# Start here — Aer Wearable handoff
 
 Updated 2026-12-08. Read this and [AGENTS.md](../../AGENTS.md), then verify the checkout before continuing.
 
 ## Current direction — December 8
 
-The user wants open-source firmware, a hands-on embedded learning path and a first release for live captions and transcript recall. Keep the existing graphics, preview and older app roadmap. Local `hardware` was clean at `c42e94b` before this documentation update. It has working host components and a minimal Zephyr entry point. The local `app` and `backend` repositories have no commits. Earlier ESP-IDF mic work is experimental context for a fresh Zephyr capture path.
+Aer is the name for the open-source project. Its first release focuses on live captions and transcript recall, with hands-on embedded learning throughout. Keep the existing graphics, preview and full app roadmap. The working host components and minimal Zephyr entry point come from the original firmware. Earlier ESP-IDF mic work provides context for a fresh Zephyr capture path.
 
-Recommend continuing in the existing firmware repository, then reviewing history, notices and build reproducibility before any public release. A new snapshot repo is the fallback if old history should stay private. Start the next lesson by tracing the Zephyr build and bringing up one Sense board. Follow with bounded mic capture over USB, host captions, saved transcripts and source-linked questions. See the [updated development plan](development_plan.md) for the first-release milestones. The user still owns implementation and build/flash execution unless they explicitly delegate a step.
+Start the next lesson by tracing the Zephyr build and bringing up one Sense board. Follow with bounded mic capture over USB, host captions, saved transcripts and source-linked questions. See the [development plan](development_plan.md) for the first-release milestones. The user still owns implementation and build/flash execution unless they explicitly delegate a step.
 
 ## Repository staging
 
-This repository was seeded from the tracked files of `ead-glass/hardware` at `c42e94b` plus the December 8 local roadmap edits. The source history remains in the original private repository. The new GitHub set is staged privately until publication review. The app and backend companion repositories start with scope notes because their original repositories contain no commits.
+This is the active firmware checkout, [aer-wearable](https://github.com/ead-glass/aer-wearable). Its snapshot starts from `ead-glass/hardware` at `c42e94b` plus the December 8 roadmap edits. [aer-handheld](https://github.com/ead-glass/aer-handheld) and [aer-backend](https://github.com/ead-glass/aer-backend) start with scope READMEs. The three Aer repositories are private during release preparation.
 
 Before public release, select a project license, verify third-party notices and remove private material from the staged repositories and all new commits. Verify a fresh checkout can run the host build and bring up one XIAO ESP32-S3 Sense in Zephyr. Proceed with the blink lesson, followed by onboard mic capture over USB.
 
