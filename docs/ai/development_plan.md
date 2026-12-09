@@ -4,7 +4,7 @@ Updated December 8, 2026. The user wants open-source firmware and wants to learn
 
 ## First release direction
 
-Continue in `aer-wearable`, the snapshot of the original firmware. Before making it public, review tracked files, snapshot history, third-party notices and contribution rights. Choose a project license and verify the build from a fresh checkout.
+Continue in `aer-hardware`, the snapshot of the original firmware. Before making it public, review tracked files, snapshot history, third-party notices and contribution rights. Choose a project license and verify the build from a fresh checkout.
 
 | Order | Milestone | Evidence |
 | ---: | --- | --- |

@@ -1,4 +1,4 @@
-# Aer Wearable
+# Aer Hardware
 
 Zephyr firmware and a laptop HUD preview for Aer, a wearable for live captions and transcript recall. The prototype uses a XIAO ESP32-S3 Sense and an ESP32-S3 DevKit.
 
@@ -12,10 +12,10 @@ Use the [personal memory ledger](docs/personal/memory_calculations.md) for per-c
 
 ## Laptop tests and preview
 
-Run these commands from the `aer-wearable` repository root. On the current Mac:
+Run these commands from the `aer-hardware` repository root. On the current Mac:
 
 ```sh
-cd /Users/aad/Documents/Code/glass/open-source/aer-wearable
+cd /Users/aad/Documents/Code/glass/open-source/aer-hardware
 ```
 
 Requires CMake 3.28+, GCC or Clang with AddressSanitizer/UndefinedBehaviorSanitizer support, and SDL3 3.4+. Unity is already included in the repository. Host commands do not require a board or Zephyr environment.
