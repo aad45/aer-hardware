@@ -1,8 +1,8 @@
 # Aer Hardware
 
-Aer is my open-source wearable project for live captions and transcript recall. I’m building it to make conversations easier to follow and revisit, with people who are hard of hearing or have memory difficulties in mind.
+Aer is my open-source smart glasses project. I’m building a wearable platform for everyday use, with a heads-up display and custom hardware planned as the project develops.
 
-**Work in progress.** This public repo contains the Zephyr firmware scaffold, a laptop HUD preview, and host tests. The current hardware target is the XIAO ESP32-S3 Sense. The next milestone is capturing audio from its onboard microphone and displaying captions in the laptop preview. See the [development plan](docs/ai/development_plan.md) for the rest of the roadmap.
+**Work in progress.** This repo contains the Zephyr firmware scaffold, a laptop HUD preview, and host tests. The current hardware target is the XIAO ESP32-S3 Sense. The [development plan](docs/ai/development_plan.md) covers the HUD, accessibility features, everyday apps, and the path to custom hardware.
 
 Active development happens on `develop`. A project-wide license is still pending. Third-party files retain their existing notices.
 
