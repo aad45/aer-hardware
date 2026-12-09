@@ -10,7 +10,7 @@ Start the next lesson by tracing the Zephyr build and bringing up one Sense boar
 
 ## Repository staging
 
-This is the active firmware checkout, [aer-wearable](https://github.com/ead-glass/aer-wearable). Its snapshot starts from `ead-glass/hardware` at `c42e94b` plus the December 8 roadmap edits. [aer-handheld](https://github.com/ead-glass/aer-handheld) and [aer-backend](https://github.com/ead-glass/aer-backend) start with scope READMEs. The three Aer repositories are private during release preparation.
+This is the active firmware checkout, [aer-wearable](https://github.com/aad45/aer-wearable). Its snapshot starts from `ead-glass/hardware` at `c42e94b` plus the December 8 roadmap edits. [aer-handheld](https://github.com/aad45/aer-handheld) and [aer-backend](https://github.com/aad45/aer-backend) start with scope READMEs. The three Aer repositories are private during release preparation.
 
 Before public release, select a project license, verify third-party notices and remove private material from the staged repositories and all new commits. Verify a fresh checkout can run the host build and bring up one XIAO ESP32-S3 Sense in Zephyr. Proceed with the blink lesson, followed by onboard mic capture over USB.
 

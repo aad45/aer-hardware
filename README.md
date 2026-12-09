@@ -2,7 +2,7 @@
 
 Zephyr firmware and a laptop HUD preview for Aer, a wearable for live captions and transcript recall. The prototype uses a XIAO ESP32-S3 Sense and an ESP32-S3 DevKit.
 
-Companion repositories: [aer-handheld](https://github.com/ead-glass/aer-handheld) and [aer-backend](https://github.com/ead-glass/aer-backend).
+Companion repositories: [aer-handheld](https://github.com/aad45/aer-handheld) and [aer-backend](https://github.com/aad45/aer-backend).
 
 **Starting on another computer or with another AI:** read [AGENTS.md](AGENTS.md), then [the current handoff](docs/ai/README.md). The [codebase structure](docs/ai/codebase_structure.md) explains the target layout and small migration steps. These documents belong to this repository and travel with committed/pushed changes.
 
