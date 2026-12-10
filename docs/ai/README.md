@@ -6,13 +6,15 @@ Updated 2026-12-09. Read this and [AGENTS.md](../../AGENTS.md), then verify the 
 
 Aer is the name for the open-source project. Its first release focuses on live captions and transcript recall, with hands-on embedded learning throughout. Keep the existing graphics, preview and full app roadmap. The working host components and minimal Zephyr entry point come from the original firmware. Earlier ESP-IDF mic work provides context for a fresh Zephyr capture path.
 
-Start the next lesson by tracing the Zephyr build and bringing up one Sense board. Follow with bounded mic capture over USB, host captions, saved transcripts and source-linked questions. See the [development plan](development_plan.md) for the first-release milestones. The user still owns implementation and build/flash execution unless they explicitly delegate a step.
+The user confirmed that Aer Hardware comes first and that the current target is the XIAO ESP32-S3 Sense running Zephyr. Start by building the current stub, recording its RAM/flash baseline and tracing one LED blink through the board configuration and GPIO driver. Then bring up bounded onboard mic capture over USB and use the existing laptop preview for captions. See the [development plan](development_plan.md) for the first-release milestones. The user still owns implementation and build/flash execution unless they explicitly delegate a step.
 
 ## Repository status
 
 This is the public firmware repository, [aer-hardware](https://github.com/aad45/aer-hardware). `develop` is the default branch for active work. Its snapshot starts from the original hardware repository at `c42e94b` plus the December 8 roadmap edits. The companion app and backend repositories are private and contain scope READMEs.
 
 A project-wide license is still pending. Verify third-party notices and keep private material out of public commits. Verify a fresh checkout can run the host build and bring up one XIAO ESP32-S3 Sense in Zephyr. Proceed with the blink lesson, followed by onboard mic capture over USB.
+
+December 9: At the user's request, configured the host build in `build/host-tests` and built `glass_preview_app` with sanitizers. Launched the SDL app with macOS display access after the sandboxed launch could not see a display. No ESP32 is required for this preview. No firmware build or flash was performed.
 
 ## Read order
 
@@ -35,7 +37,7 @@ A project-wide license is still pending. Verify third-party notices and keep pri
 | --- | --- |
 | Glasses | Complete lightweight HUD/OS shell: clock/home, notifications, launcher, settings and app lifecycle; capture, communication and local state/power |
 | Product priority | Appearance first: Even G2-like physical frames; original HUD design because the user dislikes Even's interface; comfort, low power and everyday tasks |
-| Streaming / silicon | Video remains unspecified. User now prefers STM32N6; exact board/part, SDK and migration are not selected. Continue portable firmware work |
+| Streaming / silicon | XIAO ESP32-S3 Sense on Zephyr is the current development target. STM32N6 is a prior candidate for later custom hardware. Video remains in exploration. |
 | Heavy work | Phone/backend: transcription, OCR, translation, routing, search, AI, reminder persistence and meeting-note storage/generation |
 | Scope/order | Barebones OS foundation (current screen setup/graphics) → HUD interface → mic → camera → BLE/phone → transcription → AI/search → OCR → directions → translation → reminders → meeting notes → added IMU → ring last. Design components within their implementation stages; no separate upfront planning or later second OS phase |
 | Deferred hardware | Seeed documents BLE on Sense, with camera/mic but no onboard IMU. BLE stays early; added IMU and ring do not block OS/apps. Use keyboard/local input initially |
